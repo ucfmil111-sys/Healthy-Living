@@ -1,0 +1,228 @@
+/* ------------------------------
+   GLOBAL RESET & BASE STYLES
+--------------------------------*/
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background-color: #f5f7fb;
+  color: #111827;
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* ------------------------------
+   HEADER & NAVIGATION
+--------------------------------*/
+.site-header {
+  background-color: #0f172a;
+  color: #f9fafb;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 1.4rem;
+  font-weight: 700;
+}
+
+.main-nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.main-nav a {
+  color: #e5e7eb;
+  padding: 0.4rem 0.7rem;
+  border-radius: 999px;
+  font-size: 0.95rem;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.main-nav a:hover,
+.main-nav a.active {
+  background-color: #22c55e;
+  color: #0f172a;
+}
+
+/* ------------------------------
+   PAGE LAYOUT
+--------------------------------*/
+.page-content {
+  max-width: 1100px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+/* ------------------------------
+   HERO SECTION
+--------------------------------*/
+.hero {
+  background-color: #ffffff;
+  padding: 2.5rem 2rem;
+  border-radius: 12px;
+  box-shadow: 0 12px 30px rgba(15, 23, 42, 0.08);
+  margin-bottom: 2rem;
+}
+
+.hero h1 {
+  font-size: 2rem;
+  margin-bottom: 0.75rem;
+}
+
+.hero p {
+  color: #4b5563;
+}
+
+/* ------------------------------
+   FEATURED RECIPE
+--------------------------------*/
+.featured {
+  margin-bottom: 2rem;
+}
+
+.featured-card {
+  background-color: #ffffff;
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(15, 23, 42, 0.06);
+}
+
+.featured-card h3 {
+  margin-bottom: 0.5rem;
+}
+
+/* Button */
+.btn-primary {
+  display: inline-block;
+  margin-top: 1rem;
+  background-color: #22c55e;
+  color: #0f172a;
+  padding: 0.6rem 1.3rem;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.btn-primary:hover {
+  background-color: #16a34a;
+  transform: translateY(-1px);
+}
+
+/* ------------------------------
+   HOME PAGE SECTIONS
+--------------------------------*/
+.home-sections {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.home-sections article {
+  background-color: #ffffff;
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(15, 23, 42, 0.05);
+}
+
+.home-sections h2 {
+  margin-bottom: 0.75rem;
+}
+
+.home-sections ul {
+  list-style: disc;
+  padding-left: 1.2rem;
+}
+
+/* ------------------------------
+   CONTENT PAGES (Workouts, Nutrition, etc.)
+--------------------------------*/
+.content-section {
+  background-color: #ffffff;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 8px 22px rgba(15, 23, 42, 0.06);
+}
+
+.content-section h1 {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+}
+
+.content-section h2 {
+  font-size: 1.25rem;
+  margin-top: 1.5rem;
+  margin-bottom: 0.4rem;
+}
+
+/* ------------------------------
+   CONTACT FORM
+--------------------------------*/
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  margin: 1.5rem 0;
+}
+
+.contact-form label {
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 0.6rem 0.7rem;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  font: inherit;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  outline: 2px solid #22c55e;
+  border-color: #22c55e;
+}
+
+/* ------------------------------
+   FOOTER
+--------------------------------*/
+.site-footer {
+  background-color: #0f172a;
+  color: #f9fafb;
+  text-align: center;
+  padding: 1rem;
+  margin-top: 3rem;
+  font-size: 0.85rem;
+}
+
+/* ------------------------------
+   RESPONSIVE DESIGN
+--------------------------------*/
+@media (max-width: 600px) {
+  .site-header {
+    flex-direction: column;
+    gap: 0.8rem;
+    text-align: center;
+  }
+
+  .hero {
+    padding: 1.8rem 1.2rem;
+  }
+}
